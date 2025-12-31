@@ -1,0 +1,94 @@
+{
+    "common": {
+        "loading": "Chargement...",
+        "error": "Une erreur est survenue",
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "quit": "Quitter rapidement",
+        "platform_name": "Plateforme SAFEE - Labé",
+        "reassuring_message": "« Vous n’êtes pas seul, SAFEE vous écoute, vous protège et vous accompagne »"
+    },
+    "navbar": {
+        "menu_main": "Menu principal",
+        "home": "Accueil",
+        "report": "Signalement",
+        "map": "Aide & Annuaire",
+        "blog": "La Voix des Femmes",
+        "impact": "Notre Impact",
+        "about": "À Propos",
+        "login": "Connexion / Inscription",
+        "logout": "Déconnexion",
+        "admin": "Administration",
+        "change_lang": "Changer la langue",
+        "mobile_menu": "Ouvrir le menu mobile"
+    },
+    "hero": {
+        "report_btn": "Faire un Signalement",
+        "blog_btn": "La Voix des Femmes",
+        "slide1_title": "Ensemble pour un avenir sans violence",
+        "slide1_subtitle": "Un espace sûr pour libérer la parole, obtenir de l'aide et reconstruire demain.",
+        "slide2_title": "Solidarité & Soutien à Labé",
+        "slide2_subtitle": "Accédez à un réseau d'experts et de citoyens engagés pour votre sécurité.",
+        "slide3_title": "Votre Voix compte, Votre Sécurité est notre priorité",
+        "slide3_subtitle": "Signalez, témoignez et informez-vous en toute confidentialité.",
+        "slide4_title": "Brisons le silence, Libérons l'avenir",
+        "slide4_subtitle": "Votre courage est le premier pas vers la guérison. SAFEE est là pour vous accompagner.",
+        "go_to_slide": "Aller à la diapositive"
+    },
+    "stats": {
+        "title": "Notre Impact en Temps Réel",
+        "subtitle": "La transparence au service de la confiance. Des données 100% anonymisées pour démontrer l'utilité sociale de SAFEE.",
+        "total_reports": "Signalements Reçus",
+        "treated_cases": "Cas Accompagnés",
+        "performance": "Taux de Prise en Charge",
+        "active_partners": "Partenaires Actifs",
+        "unit_partners": "ONG & Institutions",
+        "export_pdf": "Exporter le Rapport Impact (PDF)"
+    },
+    "features": {
+        "title": "Pourquoi SAFEE ?",
+        "f1_title": "Confidentialité Totale",
+        "f1_desc": "Vos signalements sont anonymisés et cryptés. Votre sécurité est notre priorité absolue.",
+        "f2_title": "Accompagnement Humain",
+        "f2_desc": "Une équipe d'experts à Labé prête à vous écouter, vous conseiller et vous protéger.",
+        "f3_title": "Réponse Rapide",
+        "f3_desc": "Des protocoles d'urgence établis avec les autorités et les services de santé locaux."
+    },
+    "footer": {
+        "description": "Système d’Appui Féminin et d’Écoute Électronique. Une plateforme dédiée à la protection, l'écoute et l'orientation des femmes.",
+        "quick_links": "Liens Rapides",
+        "help": "Aide",
+        "rights": "Tous droits réservés.",
+        "made_by": "Fait avec ❤️ par Safiatou Diallo",
+        "admin_space": "Espace Admin",
+        "confidentiality": "Confidentialité",
+        "emergency": "Urgence"
+    },
+    "security_guide": {
+        "title": "Guide de Sécurité Numérique",
+        "subtitle": "Protégez vos traces sur internet pour votre sécurité.",
+        "incognito_title": "1. Navigation Privée",
+        "incognito_desc": "Utilisez le mode 'Incognito' ou 'Privé' de votre navigateur. Cela empêche l'enregistrement de l'historique de recherche et des cookies.",
+        "history_title": "2. Supprimer l'historique",
+        "history_desc": "Si vous n'avez pas utilisé le mode privé, pensez à vider votre historique manuellement dans les paramètres du navigateur.",
+        "password_title": "3. Mots de passe",
+        "password_desc": "Ne laissez jamais votre session ouverte et évitez d'enregistrer vos mots de passe sur un appareil partagé.",
+        "warning_title": "Signes d'alerte",
+        "warning_desc": "Si votre batterie se décharge trop vite ou que votre téléphone chauffe sans raison, il se peut qu'un logiciel espion soit installé.",
+        "back_to_home": "Retour à l'accueil"
+    },
+    "support_path": {
+        "title": "Votre Parcours de Soutien",
+        "subtitle": "Chaque étape compte vers la guérison. Laissez-nous vous guider.",
+        "step1_title": "1. Urgence & Sécurité",
+        "step1_desc": "Votre sécurité immédiate est la priorité. Si vous êtes en danger, appelez le 116 ou rendez-vous dans le commissariat le plus proche à Labé.",
+        "step2_title": "2. Soins Médicaux",
+        "step2_desc": "Même sans blessure visible, un examen médical est crucial pour votre santé et pour constituer un dossier si vous le souhaitez.",
+        "step3_title": "3. Écoute & Soutien",
+        "step3_desc": "Ne restez pas seule. Nos psychologues et travailleurs sociaux partenaires sont là pour vous écouter sans jugement.",
+        "step4_title": "4. Droits & Justice",
+        "step4_desc": "Si vous décidez de porter plainte, nous vous orientons vers des avocats spécialisés qui vous accompagneront gratuitement.",
+        "back_to_home": "Retour à l'accueil",
+        "contact_expert": "Parler à un expert maintenant"
+    }
+}

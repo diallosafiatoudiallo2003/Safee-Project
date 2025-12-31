@@ -1,0 +1,94 @@
+{
+    "common": {
+        "loading": "Loading...",
+        "error": "An error occurred",
+        "save": "Save",
+        "cancel": "Cancel",
+        "quit": "Quick Exit",
+        "platform_name": "SAFEE Platform - Labé",
+        "reassuring_message": "« You are not alone, SAFEE listens, protects, and supports you »"
+    },
+    "navbar": {
+        "menu_main": "Main menu",
+        "home": "Home",
+        "report": "Report",
+        "map": "Help & Directory",
+        "blog": "Women's Voice",
+        "impact": "Our Impact",
+        "about": "About",
+        "login": "Login / Register",
+        "logout": "Logout",
+        "admin": "Admin",
+        "change_lang": "Change language",
+        "mobile_menu": "Open mobile menu"
+    },
+    "hero": {
+        "report_btn": "Make a Report",
+        "blog_btn": "Women's Voice",
+        "slide1_title": "Together for a violence-free future",
+        "slide1_subtitle": "A safe space to speak out, get help, and rebuild tomorrow.",
+        "slide2_title": "Solidarity & Support in Labé",
+        "slide2_subtitle": "Access a network of experts and citizens committed to your safety.",
+        "slide3_title": "Your Voice Matters, Your Safety is our Priority",
+        "slide3_subtitle": "Report, testify, and stay informed with complete confidentiality.",
+        "slide4_title": "Break the silence, Free the future",
+        "slide4_subtitle": "Your courage is the first step towards healing. SAFEE is here to support you.",
+        "go_to_slide": "Go to slide"
+    },
+    "stats": {
+        "title": "Our Real-Time Impact",
+        "subtitle": "Transparency at the service of trust. 100% anonymized data to demonstrate SAFEE's social utility.",
+        "total_reports": "Reports Received",
+        "treated_cases": "Cases Supported",
+        "performance": "Support Rate",
+        "active_partners": "Active Partners",
+        "unit_partners": "NGOs & Institutions",
+        "export_pdf": "Export Impact Report (PDF)"
+    },
+    "features": {
+        "title": "Why SAFEE?",
+        "f1_title": "100% Confidential",
+        "f1_desc": "Your data is protected by end-to-end encryption. Your anonymity is our absolute priority.",
+        "f2_title": "Human Support",
+        "f2_desc": "A professional listening team available to guide you to health and justice structures.",
+        "f3_title": "Fast Action",
+        "f3_desc": "An immediate alert system for effective care by the competent authorities in Labé."
+    },
+    "footer": {
+        "description": "Female Support and Electronic Listening System. A platform dedicated to the protection, listening, and guidance of women.",
+        "quick_links": "Quick Links",
+        "help": "Help",
+        "rights": "All rights reserved.",
+        "made_by": "Made with ❤️ by Safiatou Diallo",
+        "admin_space": "Admin Space",
+        "confidentiality": "Privacy Policy",
+        "emergency": "Emergency"
+    },
+    "security_guide": {
+        "title": "Digital Security Guide",
+        "subtitle": "Protect your digital footprint for your safety.",
+        "incognito_title": "1. Private Browsing",
+        "incognito_desc": "Use 'Incognito' or 'Private' mode on your browser. This prevents search history and cookies from being saved.",
+        "history_title": "2. Delete History",
+        "history_desc": "If you didn't use private mode, remember to manually clear your history in the browser settings.",
+        "password_title": "3. Passwords",
+        "password_desc": "Never leave your session open and avoid saving passwords on a shared device.",
+        "warning_title": "Warning Signs",
+        "warning_desc": "If your battery drains too fast or your phone overheats for no reason, spyware may be installed.",
+        "back_to_home": "Back to Home"
+    },
+    "support_path": {
+        "title": "Your Support Journey",
+        "subtitle": "Every step matters towards healing. Let us guide you.",
+        "step1_title": "1. Emergency & Safety",
+        "step1_desc": "Your immediate safety is the priority. If you are in danger, call 116 or go to the nearest police station in Labé.",
+        "step2_title": "2. Medical Care",
+        "step2_desc": "Even without visible injuries, a medical exam is crucial for your health and to build a case if you wish.",
+        "step3_title": "3. Listening & Support",
+        "step3_desc": "Don't be alone. Our partner psychologists and social workers are here to listen without judgment.",
+        "step4_title": "4. Rights & Justice",
+        "step4_desc": "If you decide to file a complaint, we will guide you to specialized lawyers who will support you for free.",
+        "back_to_home": "Back to Home",
+        "contact_expert": "Speak to an expert now"
+    }
+}

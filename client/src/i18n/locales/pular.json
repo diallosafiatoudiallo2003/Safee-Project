@@ -1,0 +1,94 @@
+{
+    "common": {
+        "loading": "No hebboto...",
+        "error": "Bone feanyi",
+        "save": "Resude",
+        "cancel": "Acitde",
+        "quit": "Yaltude law",
+        "platform_name": "SAFEE Platform - Labe",
+        "reassuring_message": "« On wonaa feere, SAFEE no nanayen, no reenayen, no wallayen »"
+    },
+    "navbar": {
+        "menu_main": "Menu jaɓɓorgo",
+        "home": "Jaɓɓorgo",
+        "report": "Hollande bone",
+        "map": "Wallere & Deftere",
+        "blog": "Daande Rewɓe",
+        "impact": "Wallere men",
+        "about": "Fi men",
+        "login": "Naatude / Winnditade",
+        "logout": "Yaltude",
+        "admin": "Laamu",
+        "change_lang": "Waylude demngal",
+        "mobile_menu": "Ontude menu"
+    },
+    "hero": {
+        "report_btn": "Hollande bone",
+        "blog_btn": "Daande Rewɓe",
+        "slide1_title": "Kawtal fii janngo mo bone alaa",
+        "slide1_subtitle": "Nokku deenangal fii haalaade, heɓude wallere e mahude janngo.",
+        "slide2_title": "Wallondiral e Labé",
+        "slide2_subtitle": "Heɓu gollotooɓe e yimɓe wallunooɓe fii kisal maa.",
+        "slide3_title": "Daande maa no haajaa, Kisal maa ko adii fof",
+        "slide3_subtitle": "Hollu bone, haalu ko feanyi, kadi heɓu kibaaruuji e deenangal timmungal.",
+        "slide4_title": "Helude fannu, Heɓude janngo",
+        "slide4_subtitle": "Suutaandu maa ko adii fof fii cellal. SAFEE no ɗo fii wallude ma.",
+        "go_to_slide": "Yade e natal"
+    },
+    "stats": {
+        "title": "Wallere men e sarti jooni",
+        "subtitle": "Laaɓal fii hoolondiral. Kibaaruuji deenangal timmungal fii hollude nafa SAFEE.",
+        "total_reports": "Bonneeji hollanooɗi",
+        "treated_cases": "Yimɓe wallanooɓe",
+        "performance": "Mbaawka wallere",
+        "active_partners": "Kawtal Gollidiiɓe",
+        "unit_partners": "Feddeoji e Laamu",
+        "export_pdf": "Yaltinde Rapport Impact (PDF)"
+    },
+    "features": {
+        "title": "Fii ko honɗun SAFEE?",
+        "f1_title": "100% Gunnundol",
+        "f1_desc": "Kibaaruuji maa no reenaa e ngenndiiji lugguɗi. Gunnundol maa ko ɗun woni ko adii fof.",
+        "f2_title": "Wallere Neɗɗanke",
+        "f2_desc": "Fedde nannde karallo no ɗo fii tammimbingol maa e nokkuuji cellal e laamu.",
+        "f3_title": "Wannude Law",
+        "f3_desc": "Sistemmu wannude law fii heɓude wallere e juuɗe laamu Labé."
+    },
+    "footer": {
+        "description": "Sistemmu Ballal Rewɓe e Nanndi Électronique. Jokkirgal fii reenugol, nannde e tammimbingol rewɓe.",
+        "quick_links": "Jokkondire Law",
+        "help": "Wallere",
+        "rights": "Hakkeeji fof no reenaa.",
+        "made_by": "Heɓaa ko e ❤️ Safiatou Diallo",
+        "admin_space": "Nokku Laamu",
+        "confidentiality": "Gunnundol",
+        "emergency": "Bone"
+    },
+    "security_guide": {
+        "title": "Koolol Deeƴre Ningen",
+        "subtitle": "Reenu ko woni e internet maa fii deeƴre maa.",
+        "incognito_title": "1. Navigation Privée",
+        "incognito_desc": "Huuturu 'Incognito' walla 'Privé' e navigateur maa. Ɗun haɗay winndugol ko ɗabbitaa e ko winndaa e device maa.",
+        "history_title": "2. Ittude Ko Wonnoo",
+        "history_desc": "Si a huutoraaka mode privé, ittu kibaaruuji maa e réglages navigateur maa.",
+        "password_title": "3. Helmere Guuɗorde",
+        "password_desc": "Wata a acci session maa udditii, wata a winndu helmere maa e device mo a huutoraay kanko gooto.",
+        "warning_title": "Maandeeji",
+        "warning_desc": "Si batterie maa no gassa law walla téléphone maa no wula tawa on wonaa fii huununde, logiciel espion no waawi wonde e téléphone maa.",
+        "back_to_home": "Yiltagol e Accueil"
+    },
+    "support_path": {
+        "title": "Laawol Maa fii Wallere",
+        "subtitle": "Kala diabaare no jeyaa e cellal maa. Accu men tammimbine.",
+        "step1_title": "1. Bone e Deeƴre",
+        "step1_desc": "Deeƴre maa ko ɗun woni ko adii fof. Si a woni e bone, noddu 116 walla yahu e bureau laamu ɓuranɗo ɓadaade ma e Labe.",
+        "step2_title": "2. Safaara",
+        "step2_desc": "Si a gaañaaka kadi, fof no waawi wonde, examination médicale no jogii huununde fii cellal maa kadi fii winndugol kibaaru si a faalaama.",
+        "step3_title": "3. Nannde e Wallere",
+        "step3_desc": "Wata a acca a woni a gaaño. Gollotooɓe men cellal hakkille no ɗo fii heɗagol maa tawa ɓe ñāway ma.",
+        "step4_title": "4. Hakkeeji e Laamu",
+        "step4_desc": "Si a faalaama wullagol e laamu, men tammimbine e avocats jogiiɓe karallaagal ɓe wallay ma tawa a yoɓataa.",
+        "back_to_home": "Yiltagol e Accueil",
+        "contact_expert": "Yewtidude e karallo jooni"
+    }
+}
